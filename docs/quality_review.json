@@ -1,0 +1,288 @@
+[
+  {
+    "sample": "python",
+    "card_number": 1,
+    "question": "Python 中 list 是有序还是无序，是否可变？",
+    "answer": "list 是有序的可变序列，可以增加、删除和修改元素。",
+    "topic": "列表 list",
+    "reference_numbers": [
+      1
+    ],
+    "reference_text": "1. 列表 list 是有序的可变序列，可以增加、删除和修改元素。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "有序、可变和增删改均来自Python笔记1，问答一致。"
+  },
+  {
+    "sample": "python",
+    "card_number": 2,
+    "question": "Python 中 tuple 创建后能否替换其中的元素引用？",
+    "answer": "不能，tuple 是有序的不可变序列，创建后不能替换其中的元素引用。",
+    "topic": "元组 tuple",
+    "reference_numbers": [
+      2
+    ],
+    "reference_text": "2. 元组 tuple 是有序的不可变序列，创建后不能替换其中的元素引用。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "保留“不能替换元素引用”的限定，没有误称元组内所有对象都不可变。"
+  },
+  {
+    "sample": "python",
+    "card_number": 3,
+    "question": "访问 dict 时，d[key] 与 d.get(key, default) 在键不存在时行为有何不同？",
+    "answer": "d[key] 在键不存在时抛出 KeyError；d.get(key, default) 在键不存在时返回 default。",
+    "topic": "字典取值",
+    "reference_numbers": [
+      3
+    ],
+    "reference_text": "3. 字典 dict 保存键值对。d[key] 在键不存在时抛出 KeyError；d.get(key, default) 在键不存在时返回 default。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "正确区分缺键时KeyError与返回default，未混淆两种取值。"
+  },
+  {
+    "sample": "python",
+    "card_number": 4,
+    "question": "set 能否用于去重，是否支持按位置下标访问？",
+    "answer": "set 中的元素不重复，可用于去重；集合不支持按位置下标访问。",
+    "topic": "集合 set",
+    "reference_numbers": [
+      4
+    ],
+    "reference_text": "4. 集合 set 中的元素不重复，可用于去重；集合不支持按位置下标访问。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "去重和不支持位置访问均来自笔记4，与列表问题不重复。"
+  },
+  {
+    "sample": "python",
+    "card_number": 5,
+    "question": "with open(path, encoding='utf-8') 在代码块结束时会做什么？代码块抛出异常时也会关闭文件吗？",
+    "answer": "它能在代码块结束时关闭文件，包括代码块抛出异常的情况。",
+    "topic": "文件上下文管理",
+    "reference_numbers": [
+      7
+    ],
+    "reference_text": "7. with open(path, encoding='utf-8') 能在代码块结束时关闭文件，包括代码块抛出异常的情况。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "正常结束与异常时关闭文件均有笔记7直接依据。"
+  },
+  {
+    "sample": "database",
+    "card_number": 1,
+    "question": "关系型数据库如何组织数据？表和行、列分别表示什么？",
+    "answer": "关系型数据库将数据组织为表，表中的行表示记录，列表示属性。",
+    "topic": "关系型数据库的数据组织",
+    "reference_numbers": [
+      1
+    ],
+    "reference_text": "1. 关系型数据库将数据组织为表，表中的行表示记录，列表示属性。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "关系表、行记录、列属性对应笔记1，没有新增事实。"
+  },
+  {
+    "sample": "database",
+    "card_number": 2,
+    "question": "主键有什么特点？",
+    "answer": "主键唯一标识表中的一行，主键值不能重复，也不能为 NULL。",
+    "topic": "主键",
+    "reference_numbers": [
+      2
+    ],
+    "reference_text": "2. 主键唯一标识表中的一行，主键值不能重复，也不能为 NULL。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "唯一、非重复和非NULL对应笔记2，主键定义准确。"
+  },
+  {
+    "sample": "database",
+    "card_number": 3,
+    "question": "外键的作用是什么？它的取值受什么约束？",
+    "answer": "外键用于建立表间关联，其取值受被引用键的约束，有助于维护引用完整性。",
+    "topic": "外键与引用完整性",
+    "reference_numbers": [
+      3
+    ],
+    "reference_text": "3. 外键用于建立表间关联，其取值受被引用键的约束，有助于维护引用完整性。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "表间关联、被引用键约束、引用完整性对应笔记3。"
+  },
+  {
+    "sample": "database",
+    "card_number": 4,
+    "question": "LEFT JOIN 与 INNER JOIN 在结果上有什么不同？",
+    "answer": "INNER JOIN 只返回两张表中满足连接条件的匹配行；LEFT JOIN 保留左表的所有行，若右表没有匹配行，对应的右表列为 NULL。",
+    "topic": "连接查询",
+    "reference_numbers": [
+      5,
+      6
+    ],
+    "reference_text": "5. INNER JOIN 返回两张表中满足连接条件的匹配行。\n6. LEFT JOIN 保留左表的所有行；若右表没有匹配行，对应的右表列为 NULL。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "正确区分INNER JOIN匹配行与LEFT JOIN保留左表、无匹配置NULL。"
+  },
+  {
+    "sample": "database",
+    "card_number": 5,
+    "question": "事务的原子性要求什么？提交和回滚分别使用什么语句？",
+    "answer": "原子性要求一组操作整体成功或整体失败；提交使用 COMMIT，回滚使用 ROLLBACK。",
+    "topic": "事务原子性与提交回滚",
+    "reference_numbers": [
+      7
+    ],
+    "reference_text": "7. 事务的原子性要求一组操作整体成功或整体失败；提交使用 COMMIT，回滚使用 ROLLBACK。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "整体成功或失败及COMMIT/ROLLBACK分别对应提交/回滚，来自笔记7。"
+  },
+  {
+    "sample": "network",
+    "card_number": 1,
+    "question": "IP 地址和端口号分别用于什么？",
+    "answer": "IP 地址用于在 IP 网络中标识网络接口；端口号用于区分主机上的传输层通信端点。",
+    "topic": "IP 地址与端口号",
+    "reference_numbers": [
+      1
+    ],
+    "reference_text": "1. IP 地址用于在 IP 网络中标识网络接口；端口号用于区分主机上的传输层通信端点。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "区分接口标识与传输层端点，没有混淆IP和端口。"
+  },
+  {
+    "sample": "network",
+    "card_number": 2,
+    "question": "DNS 的作用是什么？",
+    "answer": "DNS 将域名解析为相应的记录，例如将域名解析为 IP 地址。",
+    "topic": "DNS",
+    "reference_numbers": [
+      2
+    ],
+    "reference_text": "2. DNS 将域名解析为相应的记录，例如将域名解析为 IP 地址。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "将IP地址保留为DNS记录的例子，没有声称DNS只能解析IP。"
+  },
+  {
+    "sample": "network",
+    "card_number": 3,
+    "question": "TCP 提供什么样的传输服务，连接建立通常使用什么机制？",
+    "answer": "TCP 提供面向连接、可靠、有序的字节流传输；连接建立通常使用三次握手。",
+    "topic": "TCP",
+    "reference_numbers": [
+      3
+    ],
+    "reference_text": "3. TCP 提供面向连接、可靠、有序的字节流传输；连接建立通常使用三次握手。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "保留“通常三次握手”，可靠有序字节流与笔记3一致。"
+  },
+  {
+    "sample": "network",
+    "card_number": 4,
+    "question": "UDP 提供什么样的数据传输，有哪些不保证？",
+    "answer": "UDP 提供无连接的数据报传输，不保证到达、不保证顺序，也不自动重传丢失的数据报。",
+    "topic": "UDP",
+    "reference_numbers": [
+      4
+    ],
+    "reference_text": "4. UDP 提供无连接的数据报传输，不保证到达、不保证顺序，也不自动重传丢失的数据报。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "明确不保证到达和顺序、不自动重传，与TCP卡片有不同考点。"
+  },
+  {
+    "sample": "network",
+    "card_number": 5,
+    "question": "HTTPS 通过 TLS 为 HTTP 通信提供哪些保护？",
+    "answer": "HTTPS 通过 TLS 提供传输加密、完整性保护和服务器身份验证。",
+    "topic": "HTTPS 与 TLS",
+    "reference_numbers": [
+      6
+    ],
+    "reference_text": "6. HTTPS 通过 TLS 保护 HTTP 通信，提供传输加密、完整性保护和服务器身份验证。",
+    "faithfulness": "通过复核：事实来自所列笔记",
+    "accuracy": "通过复核：限定条件与原文一致",
+    "duplicate": "通过复核：本组无同义重复",
+    "answerability": "通过复核：问答对应明确",
+    "topic_review": "通过复核：主题与问题相符",
+    "review_date": "2026-11-12",
+    "review_status": "PASS 复核完成",
+    "review_observation": "TLS提供加密、完整性和服务器身份验证，与笔记6一致。"
+  }
+]

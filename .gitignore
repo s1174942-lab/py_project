@@ -1,0 +1,8 @@
+.env
+.env.local
+__pycache__/
+*.pyc
+.venv/
+.workbuddy/
+cards.json
+cards.csv

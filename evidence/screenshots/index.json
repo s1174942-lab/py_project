@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-12",
+  "method": "真实Application在Windows专用控制台运行，输入由脚本驱动，PIL ImageGrab直接捕获该窗口；非日志重绘、非模拟界面。",
+  "mode": "--demo，固定样例；不是本次新调用API",
+  "screenshots": [
+    {
+      "file": "evidence/screenshots/01_main_menu.png",
+      "description": "主菜单",
+      "sha256": "93a52d0e1ab64c4e54df5932ab842b1b441476e4dba7643c5a4be2aa54fe94c0"
+    },
+    {
+      "file": "evidence/screenshots/02_generated.png",
+      "description": "文件导入并生成2张演示卡",
+      "sha256": "91ee2f3f6feaddba4b59ba79eac85f2aea42184562945fff6bd6f3f2e9e3758d"
+    },
+    {
+      "file": "evidence/screenshots/03_browse.png",
+      "description": "浏览2张卡片",
+      "sha256": "6eec0f3e8202ef4c2605453e929c51bc98bfe005071d7eb507d0d30e91c38e1a"
+    },
+    {
+      "file": "evidence/screenshots/04_quiz_score.png",
+      "description": "自测1对1错得到50%",
+      "sha256": "0596447560ec0bcb8b9340e18a5bf413f29d899557fdc422d36a59dd7e0f0359"
+    },
+    {
+      "file": "evidence/screenshots/05_wrong_review.png",
+      "description": "错题重测后清零",
+      "sha256": "a457a9e30c819336fc2abd16670e40175e8ff04997cc61964bcb362004b58e8b"
+    },
+    {
+      "file": "evidence/screenshots/06_delete.png",
+      "description": "删除编号1",
+      "sha256": "a3494acd3cf0eac838809bd115f8ce8232077d4f7c183147fa63612a734fe67e"
+    },
+    {
+      "file": "evidence/screenshots/07_saved_json.png",
+      "description": "确认覆盖并保存JSON",
+      "sha256": "27c3c0bd9402360859b210a4b9c77573e8ea4b34de3cf6449bc9e522b918dbc8"
+    },
+    {
+      "file": "evidence/screenshots/08_exported_csv.png",
+      "description": "确认覆盖并导出CSV",
+      "sha256": "d7a8fc208c1fc2f9585062cb344c7698bea1995ee8ff375c20bee11a2afde95b"
+    },
+    {
+      "file": "evidence/screenshots/09_restarted_loaded.png",
+      "description": "新进程重启载入1张",
+      "sha256": "d5116564f2092df484ead12ce7844730e3fc9c49866aaa5d77229cdde20da0ed"
+    },
+    {
+      "file": "evidence/screenshots/10_reloaded_browse.png",
+      "description": "浏览重新载入的卡片",
+      "sha256": "00bc27707211568d8bbab1b17168ffd84d2fdd02454a4ff7384c50a2c057474f"
+    },
+    {
+      "file": "evidence/screenshots/11_loaded_note_limit.png",
+      "description": "载入后无原始笔记的提示",
+      "sha256": "02a35d1211b16f920bdbf69dabd91a2a9daa064794ca7894bcd0f93d9a36dda3"
+    }
+  ]
+}

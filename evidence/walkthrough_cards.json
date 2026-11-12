@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "question": "[本地演示数据] 如何安全地取出字典中可能不存在的键？",
+      "answer": "使用 dict.get(key, default)：键不存在时返回 default（默认为 None），不会抛出 KeyError；直接写 d[key] 则会在缺键时报错。",
+      "topic": "[本地演示数据] Python 字典"
+    }
+  ]
+}

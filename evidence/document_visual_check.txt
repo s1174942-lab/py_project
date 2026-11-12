@@ -1,0 +1,10 @@
+Word视觉检查记录
+整理日期：2026-11-12
+文件：docs/E验收与用户文档交付记录.docx
+SHA256：7E80167CB42968779613C220FEC5F7B8BF80074A81CFA67CAA27E676AD55C1DA
+工具：配套 Python、python-docx、render_docx.py、bundled Poppler。
+渲染：沿用用户本次授权的本机LibreOffice，独立临时配置，后台运行。
+最终输出13页，逐页打开PNG检查完成。正文、表格及6张附录截图无截断重叠，无额外空白页。
+11张程序窗口原始截图在evidence/screenshots；附录使用其中6张。
+渲染PDF与页面PNG仅为内部QA，不混入程序截图。
+本记录不表示已在微软Word中人工打开检查。

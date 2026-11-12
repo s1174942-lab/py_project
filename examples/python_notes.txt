@@ -1,0 +1,9 @@
+Python 基础课程笔记
+1. 列表 list 是有序的可变序列，可以增加、删除和修改元素。
+2. 元组 tuple 是有序的不可变序列，创建后不能替换其中的元素引用。
+3. 字典 dict 保存键值对。d[key] 在键不存在时抛出 KeyError；d.get(key, default) 在键不存在时返回 default。
+4. 集合 set 中的元素不重复，可用于去重；集合不支持按位置下标访问。
+5. for 循环遍历可迭代对象；break 退出当前循环；continue 跳过本轮剩余语句并进入下一轮。
+6. 函数使用 def 定义，return 返回结果；函数未执行带值的 return 时返回 None。
+7. with open(path, encoding='utf-8') 能在代码块结束时关闭文件，包括代码块抛出异常的情况。
+8. try/except 用于捕获和处理匹配类型的异常，使程序能提供反馈或执行恢复操作。

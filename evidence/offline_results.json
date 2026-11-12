@@ -1,0 +1,362 @@
+{
+  "time": "2026-11-12T10:04:55.565539+08:00",
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "tests_run": 84,
+  "successful": true,
+  "records": [
+    {
+      "test": "test_ai_service.TestAuthentication.test_401_is_not_retried_and_reports_key_problem",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_403_is_not_retried",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_api_key_is_never_leaked_into_notices",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_missing_key_never_sends_request",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_strict_mode_raises_authentication_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_strict_mode_raises_missing_key",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestAuthentication.test_strict_mode_raises_on_timeout_and_never_returns_demo",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_dotenv_is_supported_but_process_env_wins",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_env_key_is_actually_used_for_request",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_fallback_key_variable",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_invalid_numbers_fall_back_to_safe_defaults",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_no_key_when_environment_is_empty",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestConfiguration.test_reads_all_settings_from_environment",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestInputValidation.test_count_boundaries_are_accepted",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestInputValidation.test_empty_note_raises_value_error_with_hint",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestInputValidation.test_invalid_counts_raise_value_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestInputValidation.test_overlong_note_is_truncated_with_warning",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestLocalFallback.test_demo_cards_are_explicitly_marked",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestLocalFallback.test_every_failure_path_degrades",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestLocalFallback.test_fallback_cards_are_convertible_to_dicts",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestLocalFallback.test_limitation_is_explained",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestLocalFallback.test_requested_count_is_honoured_and_repeats_are_flagged",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_all_malformed_shapes_are_rejected_then_degrade",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_empty_message_content_triggers_repair",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_missing_choices_is_transport_error",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_parse_cards_raises_format_error_directly",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_repair_happens_exactly_once",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestMalformedResponse.test_repair_once_then_success",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_generate_cards_returns_plain_list",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_json_fence_and_surrounding_text_are_tolerated",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_legal_response_becomes_unified_cards",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_module_level_entry_point",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_prompt_requires_exact_count_and_strict_json",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_request_uses_env_key_and_configured_endpoint",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestNormalResponse.test_top_level_array_is_accepted",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestOfflineSelfCheck.test_self_check_runs_without_network",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestOfflineSelfCheck.test_show_prompt_prints_full_prompt",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_400_is_not_retried",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_429_retries_are_limited",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_5xx_is_retried_then_succeeds",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_broken_transport_json_is_retried",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_exponential_backoff_is_used",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_max_retries_zero_means_single_request",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_no_network_degrades_with_clear_message",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_no_sleep_when_backoff_is_zero",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_socket_timeout_is_mapped_to_timeout",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_timeout_retries_are_limited_then_degrades",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_timeout_then_success",
+      "status": "PASS"
+    },
+    {
+      "test": "test_ai_service.TestTimeoutNetworkAndRetries.test_url_error_with_timeout_reason",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_01_empty_score",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_02_all_correct",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_03_all_wrong",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_04_partial_score",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_05_shuffle_preserves_original",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_06_invalid_scores_rejected",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_07_json_chinese_roundtrip",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_08_bad_json_and_schema",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_09_missing_file",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_10_csv_bom_and_content",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_11_csv_formula_safety",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_12_no_overwrite_without_confirmation",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_13_failed_replace_preserves_original",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_14_nonexistent_parent",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_15_notes_utf8_and_empty",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_16_empty_menu_paths",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_17_invalid_count_then_default",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_18_cancel_generation_preserves_state",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_19_delete_clears_related_wrong",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_20_regenerate_clears_wrong",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_21_quit_quiz_preserves_unanswered_wrong",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_22_wrong_retry_clears_correct",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_23_failed_load_preserves_state",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_24_load_clears_session",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_25_reject_overwrite_in_menu",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_26_end_to_end_and_restart",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_27_demo_ignores_real_configuration",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_28_timeout_default_30",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_29_selfcheck_gbk_output",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_30_file_import_and_blank_note",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_31_failed_generation_preserves_state",
+      "status": "PASS"
+    },
+    {
+      "test": "test_application.AcceptanceTests.test_32_quiz_invalid_inputs_and_cancel",
+      "status": "PASS"
+    },
+    {
+      "test": "test_e_tools.ToolTests.test_live_rejection_is_blocked_and_redacted",
+      "status": "PASS"
+    },
+    {
+      "test": "test_e_tools.ToolTests.test_live_success_collects_three_samples",
+      "status": "PASS"
+    },
+    {
+      "test": "test_e_tools.ToolTests.test_result_recorder_records_only_passed_tests",
+      "status": "PASS"
+    }
+  ],
+  "failures": [],
+  "commands": [
+    {
+      "command": [
+        "feature_check.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "ai_service.py",
+        "--self-check"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "all_passed": true
+}

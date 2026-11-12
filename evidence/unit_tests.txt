@@ -1,0 +1,96 @@
+test_401_is_not_retried_and_reports_key_problem (test_ai_service.TestAuthentication.test_401_is_not_retried_and_reports_key_problem) ... ok
+test_403_is_not_retried (test_ai_service.TestAuthentication.test_403_is_not_retried) ... ok
+test_api_key_is_never_leaked_into_notices (test_ai_service.TestAuthentication.test_api_key_is_never_leaked_into_notices) ... ok
+test_missing_key_never_sends_request (test_ai_service.TestAuthentication.test_missing_key_never_sends_request)
+无密钥：零网络请求，明确提示 + 本地降级。 ... ok
+test_strict_mode_raises_authentication_error (test_ai_service.TestAuthentication.test_strict_mode_raises_authentication_error) ... ok
+test_strict_mode_raises_missing_key (test_ai_service.TestAuthentication.test_strict_mode_raises_missing_key) ... ok
+test_strict_mode_raises_on_timeout_and_never_returns_demo (test_ai_service.TestAuthentication.test_strict_mode_raises_on_timeout_and_never_returns_demo) ... ok
+test_dotenv_is_supported_but_process_env_wins (test_ai_service.TestConfiguration.test_dotenv_is_supported_but_process_env_wins) ... ok
+test_env_key_is_actually_used_for_request (test_ai_service.TestConfiguration.test_env_key_is_actually_used_for_request) ... ok
+test_fallback_key_variable (test_ai_service.TestConfiguration.test_fallback_key_variable) ... ok
+test_invalid_numbers_fall_back_to_safe_defaults (test_ai_service.TestConfiguration.test_invalid_numbers_fall_back_to_safe_defaults) ... ok
+test_no_key_when_environment_is_empty (test_ai_service.TestConfiguration.test_no_key_when_environment_is_empty) ... ok
+test_reads_all_settings_from_environment (test_ai_service.TestConfiguration.test_reads_all_settings_from_environment) ... ok
+test_count_boundaries_are_accepted (test_ai_service.TestInputValidation.test_count_boundaries_are_accepted) ... ok
+test_empty_note_raises_value_error_with_hint (test_ai_service.TestInputValidation.test_empty_note_raises_value_error_with_hint) ... ok
+test_invalid_counts_raise_value_error (test_ai_service.TestInputValidation.test_invalid_counts_raise_value_error) ... ok
+test_overlong_note_is_truncated_with_warning (test_ai_service.TestInputValidation.test_overlong_note_is_truncated_with_warning) ... ok
+test_demo_cards_are_explicitly_marked (test_ai_service.TestLocalFallback.test_demo_cards_are_explicitly_marked) ... ok
+test_every_failure_path_degrades (test_ai_service.TestLocalFallback.test_every_failure_path_degrades) ... ok
+test_fallback_cards_are_convertible_to_dicts (test_ai_service.TestLocalFallback.test_fallback_cards_are_convertible_to_dicts) ... ok
+test_limitation_is_explained (test_ai_service.TestLocalFallback.test_limitation_is_explained) ... ok
+test_requested_count_is_honoured_and_repeats_are_flagged (test_ai_service.TestLocalFallback.test_requested_count_is_honoured_and_repeats_are_flagged) ... ok
+test_all_malformed_shapes_are_rejected_then_degrade (test_ai_service.TestMalformedResponse.test_all_malformed_shapes_are_rejected_then_degrade) ... ok
+test_empty_message_content_triggers_repair (test_ai_service.TestMalformedResponse.test_empty_message_content_triggers_repair) ... ok
+test_missing_choices_is_transport_error (test_ai_service.TestMalformedResponse.test_missing_choices_is_transport_error) ... ok
+test_parse_cards_raises_format_error_directly (test_ai_service.TestMalformedResponse.test_parse_cards_raises_format_error_directly) ... ok
+test_repair_happens_exactly_once (test_ai_service.TestMalformedResponse.test_repair_happens_exactly_once)
+即使后续仍错，也只重试生成一次，不无限循环。 ... ok
+test_repair_once_then_success (test_ai_service.TestMalformedResponse.test_repair_once_then_success)
+格式错误 → 按方案重新生成一次 → 合法响应可转换为统一结构。 ... ok
+test_generate_cards_returns_plain_list (test_ai_service.TestNormalResponse.test_generate_cards_returns_plain_list) ... ok
+test_json_fence_and_surrounding_text_are_tolerated (test_ai_service.TestNormalResponse.test_json_fence_and_surrounding_text_are_tolerated) ... ok
+test_legal_response_becomes_unified_cards (test_ai_service.TestNormalResponse.test_legal_response_becomes_unified_cards)
+合法响应 → 统一 Card 结构（question/answer/topic），来源标记为 ai。 ... ok
+test_module_level_entry_point (test_ai_service.TestNormalResponse.test_module_level_entry_point)
+team_integration 可直接 import 模块级 generate_cards。 ... ok
+test_prompt_requires_exact_count_and_strict_json (test_ai_service.TestNormalResponse.test_prompt_requires_exact_count_and_strict_json) ... ok
+test_request_uses_env_key_and_configured_endpoint (test_ai_service.TestNormalResponse.test_request_uses_env_key_and_configured_endpoint) ... ok
+test_top_level_array_is_accepted (test_ai_service.TestNormalResponse.test_top_level_array_is_accepted) ... ok
+test_self_check_runs_without_network (test_ai_service.TestOfflineSelfCheck.test_self_check_runs_without_network) ... ok
+test_show_prompt_prints_full_prompt (test_ai_service.TestOfflineSelfCheck.test_show_prompt_prints_full_prompt) ... ok
+test_400_is_not_retried (test_ai_service.TestTimeoutNetworkAndRetries.test_400_is_not_retried) ... ok
+test_429_retries_are_limited (test_ai_service.TestTimeoutNetworkAndRetries.test_429_retries_are_limited) ... ok
+test_5xx_is_retried_then_succeeds (test_ai_service.TestTimeoutNetworkAndRetries.test_5xx_is_retried_then_succeeds) ... ok
+test_broken_transport_json_is_retried (test_ai_service.TestTimeoutNetworkAndRetries.test_broken_transport_json_is_retried) ... ok
+test_exponential_backoff_is_used (test_ai_service.TestTimeoutNetworkAndRetries.test_exponential_backoff_is_used) ... ok
+test_max_retries_zero_means_single_request (test_ai_service.TestTimeoutNetworkAndRetries.test_max_retries_zero_means_single_request) ... ok
+test_no_network_degrades_with_clear_message (test_ai_service.TestTimeoutNetworkAndRetries.test_no_network_degrades_with_clear_message)
+无网络：连接失败提示 + 有限重试 + 降级。 ... ok
+test_no_sleep_when_backoff_is_zero (test_ai_service.TestTimeoutNetworkAndRetries.test_no_sleep_when_backoff_is_zero) ... ok
+test_socket_timeout_is_mapped_to_timeout (test_ai_service.TestTimeoutNetworkAndRetries.test_socket_timeout_is_mapped_to_timeout) ... ok
+test_timeout_retries_are_limited_then_degrades (test_ai_service.TestTimeoutNetworkAndRetries.test_timeout_retries_are_limited_then_degrades)
+超时：只做有限次重试（1+2=3 次），随后降级并给出明确提示。 ... ok
+test_timeout_then_success (test_ai_service.TestTimeoutNetworkAndRetries.test_timeout_then_success) ... ok
+test_url_error_with_timeout_reason (test_ai_service.TestTimeoutNetworkAndRetries.test_url_error_with_timeout_reason) ... ok
+test_01_empty_score (test_application.AcceptanceTests.test_01_empty_score) ... ok
+test_02_all_correct (test_application.AcceptanceTests.test_02_all_correct) ... ok
+test_03_all_wrong (test_application.AcceptanceTests.test_03_all_wrong) ... ok
+test_04_partial_score (test_application.AcceptanceTests.test_04_partial_score) ... ok
+test_05_shuffle_preserves_original (test_application.AcceptanceTests.test_05_shuffle_preserves_original) ... ok
+test_06_invalid_scores_rejected (test_application.AcceptanceTests.test_06_invalid_scores_rejected) ... ok
+test_07_json_chinese_roundtrip (test_application.AcceptanceTests.test_07_json_chinese_roundtrip) ... ok
+test_08_bad_json_and_schema (test_application.AcceptanceTests.test_08_bad_json_and_schema) ... ok
+test_09_missing_file (test_application.AcceptanceTests.test_09_missing_file) ... ok
+test_10_csv_bom_and_content (test_application.AcceptanceTests.test_10_csv_bom_and_content) ... ok
+test_11_csv_formula_safety (test_application.AcceptanceTests.test_11_csv_formula_safety) ... ok
+test_12_no_overwrite_without_confirmation (test_application.AcceptanceTests.test_12_no_overwrite_without_confirmation) ... ok
+test_13_failed_replace_preserves_original (test_application.AcceptanceTests.test_13_failed_replace_preserves_original) ... ok
+test_14_nonexistent_parent (test_application.AcceptanceTests.test_14_nonexistent_parent) ... ok
+test_15_notes_utf8_and_empty (test_application.AcceptanceTests.test_15_notes_utf8_and_empty) ... ok
+test_16_empty_menu_paths (test_application.AcceptanceTests.test_16_empty_menu_paths) ... ok
+test_17_invalid_count_then_default (test_application.AcceptanceTests.test_17_invalid_count_then_default) ... ok
+test_18_cancel_generation_preserves_state (test_application.AcceptanceTests.test_18_cancel_generation_preserves_state) ... ok
+test_19_delete_clears_related_wrong (test_application.AcceptanceTests.test_19_delete_clears_related_wrong) ... ok
+test_20_regenerate_clears_wrong (test_application.AcceptanceTests.test_20_regenerate_clears_wrong) ... ok
+test_21_quit_quiz_preserves_unanswered_wrong (test_application.AcceptanceTests.test_21_quit_quiz_preserves_unanswered_wrong) ... ok
+test_22_wrong_retry_clears_correct (test_application.AcceptanceTests.test_22_wrong_retry_clears_correct) ... ok
+test_23_failed_load_preserves_state (test_application.AcceptanceTests.test_23_failed_load_preserves_state) ... ok
+test_24_load_clears_session (test_application.AcceptanceTests.test_24_load_clears_session) ... ok
+test_25_reject_overwrite_in_menu (test_application.AcceptanceTests.test_25_reject_overwrite_in_menu) ... ok
+test_26_end_to_end_and_restart (test_application.AcceptanceTests.test_26_end_to_end_and_restart) ... ok
+test_27_demo_ignores_real_configuration (test_application.AcceptanceTests.test_27_demo_ignores_real_configuration) ... ok
+test_28_timeout_default_30 (test_application.AcceptanceTests.test_28_timeout_default_30) ... ok
+test_29_selfcheck_gbk_output (test_application.AcceptanceTests.test_29_selfcheck_gbk_output) ... ok
+test_30_file_import_and_blank_note (test_application.AcceptanceTests.test_30_file_import_and_blank_note) ... ok
+test_31_failed_generation_preserves_state (test_application.AcceptanceTests.test_31_failed_generation_preserves_state) ... ok
+test_32_quiz_invalid_inputs_and_cancel (test_application.AcceptanceTests.test_32_quiz_invalid_inputs_and_cancel) ... ok
+test_live_rejection_is_blocked_and_redacted (test_e_tools.ToolTests.test_live_rejection_is_blocked_and_redacted) ... ok
+test_live_success_collects_three_samples (test_e_tools.ToolTests.test_live_success_collects_three_samples) ... ok
+test_result_recorder_records_only_passed_tests (test_e_tools.ToolTests.test_result_recorder_records_only_passed_tests) ... ok
+
+----------------------------------------------------------------------
+Ran 84 tests in 0.182s
+
+OK
